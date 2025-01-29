@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marching Squares Terrain Lab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Marching Squares Terrain Lab</h1>
+      <p>Animated contour-map rendering using marching squares on procedural scalar fields.</p>
+    </header>
+
+    <section class="controls">
+      <label>Iso Threshold
+        <input id="threshold" type="range" min="0.2" max="0.85" value="0.5" step="0.01" />
+        <span id="thresholdVal">0.50</span>
+      </label>
+
+      <label>Noise Scale
+        <input id="scale" type="range" min="0.02" max="0.18" value="0.08" step="0.01" />
+        <span id="scaleVal">0.08</span>
+      </label>
+
+      <label>Flow Speed
+        <input id="flow" type="range" min="0.1" max="2.8" value="1.0" step="0.1" />
+        <span id="flowVal">1.0</span>
+      </label>
+
+      <label>Cell Size
+        <input id="cell" type="range" min="8" max="24" value="14" step="1" />
+        <span id="cellVal">14</span>
+      </label>
+
+      <button id="regenerate">Regenerate Seed</button>
+    </section>
+
+    <canvas id="terrain" width="1180" height="700" aria-label="Marching squares terrain canvas"></canvas>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
