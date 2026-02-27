@@ -17,3 +17,5 @@ Demonstrates:
 - Procedural noise-driven simulations
 - Real-time canvas rendering
 - Interactive algorithm visualization design
+
+Review burst seed PR (2026-02-27).
